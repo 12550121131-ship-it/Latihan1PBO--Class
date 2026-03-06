@@ -29,3 +29,8 @@ restaurant2 = Restaurant('Rumah Makan Tabona', 'Medan')
 
 restaurant2.describe_restaurant()
 
+
+
+restaurant3 = Restaurant('Tinoor Asli Manado', 'Manado')
+
+restaurant3.describe_restaurant()
